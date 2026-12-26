@@ -1,0 +1,4 @@
+-keep class com.sonicsync.pro.imo.engine.NativeAudioBridge { *; }
+-keep class com.sonicsync.pro.imo.data.** { *; }
+-keepattributes *Annotation*
+-dontwarn com.google.oboe.**

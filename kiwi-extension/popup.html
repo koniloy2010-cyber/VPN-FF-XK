@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>XKB VPN Voice Booster</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <img src="icons/icon48.png" alt="XKB VPN" class="logo">
+      <div class="title-wrap">
+        <h2>XKB VPN</h2>
+        <span>Free Fire Voice Booster</span>
+      </div>
+    </div>
+
+    <!-- Center Giant Start Button -->
+    <div class="center-stage">
+      <button id="startBtn" class="hero-btn">
+        <span class="btn-text">START BOOSTER</span>
+        <span class="btn-sub">FOR FREE FIRE</span>
+      </button>
+      <div id="statusBadge" class="status-badge">STANDBY</div>
+    </div>
+
+    <!-- Free Fire Gaming Priority -->
+    <div class="feature-box">
+      <div class="feature-header">
+        <strong>🔥 Free Fire Background Mode</strong>
+        <label class="switch">
+          <input type="checkbox" id="ffMode" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <p>Keeps Grrr & Beat sounds active in the background when Free Fire is open.</p>
+    </div>
+
+    <!-- 0-300 Mic Boost -->
+    <div class="control-box">
+      <div class="control-label">
+        <span>Microphone Boost</span>
+        <span id="boostVal" class="val-pill">180 / 300</span>
+      </div>
+      <input type="range" id="boostSlider" min="0" max="300" value="180">
+    </div>
+
+    <!-- Quick Toggles -->
+    <div class="toggle-grid">
+      <button id="grrrBtn" class="toggle-btn active">Grrr Bass ON</button>
+      <button id="beatBtn" class="toggle-btn active">808 Beat ON</button>
+      <button id="mode30000Btn" class="toggle-btn active">30,000X ON</button>
+    </div>
+
+    <div class="footer">
+      <span>XKB-SIR Official • Ultra HD Audio</span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

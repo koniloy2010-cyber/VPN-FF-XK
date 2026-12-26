@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "XKB VPN – Free Fire Voice Booster",
+  "short_name": "XKB VPN",
+  "version": "1.0.0",
+  "description": "High-power Free Fire gaming & call voice booster with continuous Grrr sound, 808 beat sync, and 30,000X overdrive for Kiwi Browser.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "offscreen"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "XKB VPN Voice Booster"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
